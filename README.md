@@ -4,8 +4,14 @@
   </a>
 </p>
 
+<h1 align="center">🖥️🎮 INFORGAMERS 🎮🖥️</h1>
+
 <p align="center">
   <strong>Técnico em Informática | Proprietário da Inforgamers | Assistência técnica em computadores e videogames</strong>
+</p>
+
+<p align="center">
+  <code>&gt; loading profile... [██████████] 100% 🕹️</code>
 </p>
 
 <div align="center">
@@ -44,6 +50,24 @@ Sou **Alexsandro Dias Prates**, Técnico em Informática e proprietário da **In
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+
+---
+
+## 🐍🎮 Cobrinha das Contribuições 🎮🐍
+
+<p align="center">
+  A cobrinha come os quadradinhos do meu gráfico de contribuições — atualizada automaticamente todos os dias pelo GitHub Actions! 🕹️
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/inforgamers/inforgamers/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/inforgamers/inforgamers/output/github-contribution-grid-snake.svg">
+    <img alt="Cobrinha das contribuições do GitHub" src="https://raw.githubusercontent.com/inforgamers/inforgamers/output/github-contribution-grid-snake.svg">
+  </picture>
+</p>
+
+---
 
 ## 📁 Projetos em destaque
 
